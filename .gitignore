@@ -1,0 +1,25 @@
+# Qt Creator / qmake build outputs
+build/
+*/build/
+.debug/
+.release/
+*.Debug
+*.Release
+Makefile
+.DS_Store
+Thumbs.db
+
+# Compiled binaries and object files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Qt generated files
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
