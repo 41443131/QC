@@ -1,4 +1,4 @@
-# NewCodeEditor-v3
+# One Code
 
 以 Qt Widgets / C++17 製作的簡易程式碼編輯器，支援檔案編輯、語法高亮、編譯執行與 Git 基本操作。
 
